@@ -1,24 +1,67 @@
-Hi, I'm Sum Panha 👋
+# Hi, I'm Sum Panha 👋
 
-Backend & Full-Stack Software Engineer based in Phnom Penh, Cambodia 🇰🇭
-Lead Developer Edunity — a bilingual study-partner and study-circle community startup for Cambodian learners.
+**Backend & Full-Stack Software Engineer** based in Phnom Penh, Cambodia 🇰🇭
 
- Featured Project: Edunity
+I enjoy building scalable backend systems, developing full-stack applications, and turning ideas into practical software solutions.
 
-Edunity (sumpanha/Edunity) helps high-school students, university students, and independent learners find study partners, join study circles, share exam resources, and chat in real time.
-• Frontend: React 19, TypeScript, Vite, Tailwind CSS, Zustand, i18next (Khmer & English)
-• Backend: Java 21, Spring Boot 3.4, Spring Security (JWT + TOTP 2FA + OAuth2), WebSocket (STOMP)
-• Data & Infrastructure: PostgreSQL, Flyway, Redis, RabbitMQ, Docker, Kubernetes, Cloudinary
+Currently, I'm the **Lead Developer at Edunity**, a bilingual learning and study-community platform built to connect Cambodian learners through study partners, study circles, shared resources, and real-time communication.
 
- Tech Stack
+---
 
-• Languages: Java, TypeScript, JavaScript, SQL, C++
-• Backend & APIs: Spring Boot, Spring Security, Spring Data JPA, RESTful APIs, WebSockets
-• Frontend: React, Tailwind CSS, Vite, HTML5, CSS3
-• Databases & DevOps: PostgreSQL, H2, Redis, Docker, Kubernetes, Git, GitHub Actions
+## 🚀 Featured Project
 
- Connect With Me
+### Edunity — Learn Together. Grow Together.
 
-• Portfolio: sumpanha.com (coming soon)
-• LinkedIn: linkedin.com/in/sum-panha-8092a1423
-• GitHub: @sumpanha
+**[sumpanha/Edunity](https://github.com/sumpanha/Edunity)**
+
+Edunity is a learning platform designed for high-school students, university students, and independent learners.
+
+The platform aims to make collaborative learning more accessible by allowing learners to:
+
+- Find study partners and connect with other learners.
+- Create and join collaborative study circles.
+- Share learning materials and examination resources.
+- Communicate through real-time messaging.
+- Learn in both Khmer and English.
+
+**Technology behind Edunity**
+
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, Zustand, i18next
+- **Backend:** Java 21, Spring Boot 3.4, Spring Security
+- **Authentication:** JWT, TOTP 2FA, OAuth2
+- **Real-time Communication:** WebSocket (STOMP)
+- **Database & Infrastructure:** PostgreSQL, Flyway, Redis, RabbitMQ, Docker, Kubernetes, Cloudinary
+
+---
+
+## 🛠️ Technical Skills
+
+**Languages**
+- Java, TypeScript, JavaScript, SQL, C++
+
+**Backend Development**
+- Spring Boot, Spring Security, Spring Data JPA
+- RESTful API Design
+- Authentication & Authorization
+- WebSocket & Real-time Systems
+
+**Frontend Development**
+- React, Tailwind CSS, Vite
+- HTML5, CSS3
+
+**Databases & Infrastructure**
+- PostgreSQL, MySQL, H2
+- Redis, Docker, Kubernetes
+- Git, GitHub Actions
+
+---
+
+## 🤝 Connect With Me
+
+- **Portfolio:** [sumpanha.com](https://sumpanha.com) *(Coming Soon)*
+- **LinkedIn:** [Sum Panha](https://linkedin.com/in/sum-panha-8092a1423)
+- **GitHub:** [@sumpanha](https://github.com/sumpanha)
+
+---
+
+*Building software, solving problems, and continuously getting better at what I do.*
