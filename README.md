@@ -4,27 +4,31 @@
 
 I enjoy building scalable backend systems, developing full-stack applications, and turning ideas into practical software solutions.
 
-Currently, I'm the **Lead Developer at Edunity**, a bilingual learning and study-community platform built to connect Cambodian learners through study partners, study circles, shared resources, and real-time communication.
+Currently, I'm a **Co-Founder & Lead Developer of Edunity**, a team-driven startup building a bilingual learning platform and study-community ecosystem for Cambodian learners. Together with my co-founders, we're turning our vision into a platform that makes collaborative learning more accessible.
 
 ---
 
 ## 🚀 Featured Project
 
-### Edunity — Learn Together. Grow Together.
+### Edunity — A Learning Community Startup
 
 **[sumpanha/Edunity](https://github.com/sumpanha/Edunity)**
 
-Edunity is a learning platform designed for high-school students, university students, and independent learners.
+Edunity is a team startup project that aims to make collaborative learning more accessible to Cambodian students and independent learners.
 
-The platform aims to make collaborative learning more accessible by allowing learners to:
+We're building a bilingual platform where learners can:
 
 - Find study partners and connect with other learners.
 - Create and join collaborative study circles.
 - Share learning materials and examination resources.
 - Communicate through real-time messaging.
-- Learn in both Khmer and English.
+- Access a learning community in both Khmer and English.
 
-**Technology behind Edunity**
+**My Role:** Lead Developer
+
+I lead the technical development of the platform, contribute to architectural decisions, and work with the team to turn our startup vision into a functional product.
+
+**Technology Stack**
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, Zustand, i18next
 - **Backend:** Java 21, Spring Boot 3.4, Spring Security
@@ -36,23 +40,15 @@ The platform aims to make collaborative learning more accessible by allowing lea
 
 ## 🛠️ Technical Skills
 
-**Languages**
-- Java, TypeScript, JavaScript, SQL, C++
+**Languages:** Java, TypeScript, JavaScript, SQL, C++
 
-**Backend Development**
-- Spring Boot, Spring Security, Spring Data JPA
-- RESTful API Design
-- Authentication & Authorization
-- WebSocket & Real-time Systems
+**Backend Development:** Spring Boot, Spring Security, Spring Data JPA, RESTful APIs, Authentication & Authorization, WebSocket
 
-**Frontend Development**
-- React, Tailwind CSS, Vite
-- HTML5, CSS3
+**Frontend Development:** React, Tailwind CSS, Vite, HTML5, CSS3
 
-**Databases & Infrastructure**
-- PostgreSQL, MySQL, H2
-- Redis, Docker, Kubernetes
-- Git, GitHub Actions
+**Databases & Infrastructure:** PostgreSQL, MySQL, H2, Redis, Docker, Kubernetes
+
+**Tools:** Git, GitHub, GitHub Actions
 
 ---
 
@@ -64,4 +60,4 @@ The platform aims to make collaborative learning more accessible by allowing lea
 
 ---
 
-*Building software, solving problems, and continuously getting better at what I do.*
+*Building meaningful software, collaborating with great people, and growing through every challenge.*
