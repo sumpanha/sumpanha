@@ -5,7 +5,7 @@
 
 <!-- Typing SVG Subtitle -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Sum+Panha+(Nhazz)+%E2%80%94+Full-Stack+Engineer;Building+scalable+APIs+%26+modern+web+apps;Founder+of+ReanCircle+(Edunity);Next+stop%3A+Master%27s+in+AI+%26+Machine+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Sum+Panha+(Nhazz)+%E2%80%94+Full-Stack+Engineer;Building+scalable+APIs+%26+modern+web+apps;Lead+Developer+of+ReanCircle+(Edunity)" alt="Typing SVG" />
 </a>
 
 <br/>
