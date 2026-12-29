@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Dark-themed Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=200&section=header&text=sumpanha&fontSize=50&fontColor=e6edf3&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Aspirant%20%7C%20Phnom%20Penh&descAlignY=60&descSize=16" width="100%" alt="sumpanha Header" />
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=200&section=header&text=sumpanha&fontSize=50&fontColor=e6edf3&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Aspirant%20%7C%20Phnom%20Penh&descAlignY=60&descSize=16" width="100%" alt="sumpanha Header" />
 
 <!-- Typing SVG Subtitle -->
 <a href="https://git.io/typing-svg">
