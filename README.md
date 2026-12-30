@@ -1,9 +1,6 @@
 <div align="center">
 
-<!-- Dark-themed Header Banner -->
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=200&section=header&text=sumpanha&fontSize=50&fontColor=e6edf3&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Aspirant%20%7C%20Phnom%20Penh&descAlignY=60&descSize=16" width="100%" alt="sumpanha Header" />
 
-<!-- Typing SVG Subtitle -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Sum+Panha+(Nhazz)+%E2%80%94+Full-Stack+Engineer;Building+scalable+APIs+%26+modern+web+apps;Lead+Developer+of+ReanCircle+(Edunity)" alt="Typing SVG" />
 </a>
